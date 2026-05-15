@@ -1,0 +1,67 @@
+name: cognitivism-psychology-deep
+version: 1.0.0
+domains:
+- cognitivism-psychology-deep
+summary: Interdisciplinary deep dive into cognitivism and memory that maps mid‑20th‑century
+  cognitive‑revolution figures and paradigms (Chomsky, Fodor, Neisser, Marr, Newell
+  & Simon), contrasts symbolic/physical‑symbol systems with connectionism and modularity,
+  and surveys canonical experimental methods (reaction‑time, Sternberg, serial‑position,
+  cocktail‑party, DRM). Integrates computational and neuroscientific accounts of encoding,
+  consolidation and retrieval—Atkinson‑Shiffrin, Baddeley & Hitch, hippocampal indexing,
+  Hebbian/LTP and synaptic tagging, reconsolidation and sleep effects—alongside theories
+  of episodic remembering (causal‑trace, simulation, autonoesis), confabulation/false
+  memory, encoding strategies, retrieval practice, and debates over representational
+  content and psychosemantics. Complements core cognitive theory with applied and
+  interdisciplinary threads on external/extended memory, personal information management
+  (PIM) tasks and privacy, and information‑thermodynamics (Shannon, algorithmic complexity,
+  Landauer, Maxwell/Szilard, stochastic thermodynamics), plus a focused historical/philosophical
+  cluster on Bernard Mandeville's moral psychology and reception.
+language: it
+sources:
+- url: https://plato.stanford.edu/entries/mental-representation/
+  fetched: '2026-05-13'
+  hash: c441885f403eb3830013e65814eecd6f8ed93ac0d7220c2eedeafdf9d6f49335
+- url: https://en.wikipedia.org/wiki/Cognitive_science
+  fetched: '2026-05-13'
+  hash: fa0b2f39eb0787ccf7da153d356baf2194547b18545078d3f38e14e98db57ca7
+- url: https://en.wikipedia.org/wiki/Encoding_(memory)
+  fetched: '2026-05-13'
+  hash: 2605bee5d3252b8a1a8e579421480cebd0ec6fee70c02fa1015a82f28a08b363
+- url: https://en.wikipedia.org/wiki/Jerry_Fodor
+  fetched: '2026-05-13'
+  hash: c94028e3fbde7ac17915feee783fb497f7fe9cf24e7d8991d4d87d94b91e94ec
+- url: https://en.wikipedia.org/wiki/Long-term_memory
+  fetched: '2026-05-13'
+  hash: 4dace59054a6b8095986a0b473872717dad11f27ade8c0b23f46501d6245bb53
+- url: https://en.wikipedia.org/wiki/Mnemonic
+  fetched: '2026-05-13'
+  hash: 180b7b9990a49b2002c94abb06d118bae96e76e522867ce0fc5f62d7ef4fa0fa
+- url: https://en.wikipedia.org/wiki/Personal_information_management
+  fetched: '2026-05-13'
+  hash: c1a41e2b44e0c5eabd5ff551a4f6d1c6a5700f97baf898875b83c2d3c185d09c
+- url: https://en.wikipedia.org/wiki/Psychology
+  fetched: '2026-05-13'
+  hash: f723e439aa759ca1f535aa4f4c5a368f24d5eb7013b0e0f1509ce03842a7688d
+signature: null
+min_node_version: 0.1.0
+scope: deep_dive
+brief: 'COVER: the cognitive revolution (1950s-70s) and origins of cognitivism in
+  psychology; key figures and primary works (Ulric Neisser, George A. Miller, Jerome
+  Bruner, Allen Newell, Herbert A. Simon, Noam Chomsky, Donald Broadbent); foundational
+  concepts and models (information-processing framework, mental representation, schemas,
+  symbolic/production-rule architectures, short-term vs. working memory, stages of
+  processing, reaction-time methodology); computational and formal approaches (Turing
+  test, Marr-level analysis, production systems, ACT-R, SOAR, formal models and key
+  equations where relevant); empirical methods and classic experiments (Cherry, Broadbent
+  filter, Miller 7±2, Neisser perception studies, Bruner categorization, reaction-time
+  paradigms); major critiques, alternatives, and debates (connectionism/neural networks,
+  parallel distributed processing, embodied cognition, ecological psychology, criticisms
+  from behaviorism and later cognitive neuroscience); primary sources and canonical
+  papers/books to prioritize (Neisser 1967, Miller 1956, Chomsky 1959 review, Newell
+  & Simon 1972, Anderson & Lebiere on ACT-R) and key archival materials. EXCLUDE:
+  cognitivism in metaethics or moral philosophy (e.g., Moore, Parfit); cognitive-behavioral
+  therapy as a clinical treatment unless directly discussing historical conceptual
+  links to cognitivism; general cognitive science surveys that do not focus on the
+  psychological school of cognitivism; unrelated computational fields (e.g., modern
+  machine-learning engineering specifics) and popular self-help interpretations of
+  cognitive theories.'
